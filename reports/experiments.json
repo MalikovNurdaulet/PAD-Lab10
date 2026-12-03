@@ -10,5 +10,16 @@
       "MAE_cv": 34538.8112,
       "R2_cv": 0.7069
     }
+  },
+  {
+    "name": "nw_grid_best",
+    "time": "2026-12-03T06:57:21",
+    "params": {
+      "bandwidth": 0.8,
+      "kernel": "gaussian"
+    },
+    "metrics": {
+      "MAE_cv": 32645.3445
+    }
   }
 ]
