@@ -61,5 +61,37 @@
       "MAE": 33350.9769,
       "R2": 0.7717
     }
+  },
+  {
+    "name": "nw_photos_best",
+    "time": "2026-12-03T07:07:05",
+    "params": {
+      "nadarayawatsonregressor__bandwidth": 0.8,
+      "nadarayawatsonregressor__kernel": "gaussian",
+      "photos": true
+    },
+    "metrics": {
+      "MAE_cv": 33700.3844
+    }
+  },
+  {
+    "name": "lr_without_photos",
+    "time": "2026-12-03T07:07:21",
+    "params": {
+      "photos": false
+    },
+    "metrics": {
+      "MAE_cv": 24941.6664
+    }
+  },
+  {
+    "name": "lr_with_photos",
+    "time": "2026-12-03T07:07:21",
+    "params": {
+      "photos": true
+    },
+    "metrics": {
+      "MAE_cv": 24936.5474
+    }
   }
 ]

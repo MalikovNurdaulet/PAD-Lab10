@@ -38,3 +38,5 @@ class DataModule:
                             OneHotEncoder(handle_unknown="ignore")) 
         return make_column_transformer((num, self.NUM_COLS), 
                                        (cat, self.CAT_COLS)) 
+class PhotosDataModule(DataModule):
+    NUM_COLS = DataModule.NUM_COLS + ["photos"]
