@@ -21,5 +21,45 @@
     "metrics": {
       "MAE_cv": 32645.3445
     }
+  },
+  {
+    "name": "test_Надарая — Ватсон",
+    "time": "2026-12-03T06:59:01",
+    "params": {},
+    "metrics": {
+      "MAE_test": 33350.9769,
+      "R2_test": 0.7717
+    }
+  },
+  {
+    "name": "test_kNN",
+    "time": "2026-12-03T06:59:01",
+    "params": {},
+    "metrics": {
+      "MAE_test": 32333.7837,
+      "R2_test": 0.7835
+    }
+  },
+  {
+    "name": "test_Линейная регрессия",
+    "time": "2026-12-03T06:59:01",
+    "params": {},
+    "metrics": {
+      "MAE_test": 24969.7103,
+      "R2_test": 0.8709
+    }
+  },
+  {
+    "name": "train.py",
+    "time": "2026-12-03T07:03:13",
+    "params": {
+      "data": "data/astana_rent_class.csv",
+      "kernel": "gaussian",
+      "bandwidth": 0.8
+    },
+    "metrics": {
+      "MAE": 33350.9769,
+      "R2": 0.7717
+    }
   }
 ]
