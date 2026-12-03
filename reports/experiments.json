@@ -1,0 +1,14 @@
+[
+  {
+    "name": "nw_scaled_h1",
+    "time": "2026-12-03T06:56:04",
+    "params": {
+      "bandwidth": 1.0,
+      "scale": true
+    },
+    "metrics": {
+      "MAE_cv": 34538.8112,
+      "R2_cv": 0.7069
+    }
+  }
+]
