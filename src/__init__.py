@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd 
 from src.data import DataModule 
   
-dm = DataModule("../data/astana_rent_class.csv") 
+dm = DataModule("data/astana_rent_class.csv") 
 df = dm.load() 
 print(df.shape) 
 print(df[DataModule.NUM_COLS + DataModule.CAT_COLS].isna().sum()) 

@@ -7,7 +7,6 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 class DataModule: 
     """Отвечает за всё, что связано с данными: чтение, разбиение, предобработку.""" 
-  
     NUM_COLS = ["rooms", "area", "floor", "floors", "year", "dist_center"] 
     CAT_COLS = ["district", "furniture"] 
     TARGET = "price" 
